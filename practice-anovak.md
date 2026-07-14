@@ -11,7 +11,7 @@ I like pie more than cake. Cake is too sweet. The frosting is always too thick. 
 
 # German Chocolate Cake
 
-German chocolate cake is a rich, layered dessert known for its signature coconut-pecan frosting and moist chocolate cake. Despite its name, the cake is an American classic, named after Samuel German, who developed a type of sweet baking chocolate. The combination of tender chocolate layers with the sweet, nutty frosting creates a unique balance of flavors and textures that has made this cake a favorite for birthdays, holidays, and special occasions.
+German chocolate cake is a rich, layered dessert known for its signature coconut-pecan frosting and moist chocolate cake. Despite its name, the *cake* is an American classic, named after **Samuel German**, who developed a type of sweet baking chocolate. The combination of `tender chocolate` layers with the sweet, nutty frosting creates a unique balance of flavors and textures that has made this cake a favorite for birthdays, holidays, and special occasions.
 
 # Fruit Pie
 
